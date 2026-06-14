@@ -1,0 +1,75 @@
+#Pharmacie{
+    height: 100vh;
+  
+}
+.mainphar{
+    background-image: url("../Images/pharmacies.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow-y: scroll;
+}
+.recherche{
+    width: 900px;
+    height: 50px;
+    margin-left: 500px;
+    margin-top: 50px;
+    border-radius: 25px;
+    text-align: center;
+    background-color: #F5F5F5;
+    opacity: 0.8;
+}
+.i{
+  position: absolute;
+  left: 550px;
+  top: 75px;
+}
+.div{
+    position: relative;
+}
+.guigon{
+    display: flex;
+    width: 900px;
+    height: 180px;
+    border-radius: 15px;
+    background-color: #F5F5F5;
+    margin-left: 500px;
+    margin-top: 50px;
+    opacity: 0.8;
+}
+.guigonA{
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.gui{
+    margin-left: 50px;
+    margin-top: 20px;
+}
+.gui1{
+    margin-left: 50px;
+    margin-top: 20px;
+    color: #B8AFAF;
+}
+.gui2{
+    width: 100px;
+    height: 30px;
+    border-radius: 20px;
+    background-color: #CCF7EB;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    margin-left: 50px;
+    color: #3A979C;
+}
+.guigonB{
+    margin-left: 300px;
+    margin-top: 70px;
+}
+.guigonB button{
+    border-radius: 15px;
+    background-color: #3A979C;
+    color: #ffffff;
+}

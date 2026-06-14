@@ -17,6 +17,13 @@ export function accueil() {
                 location.hash = "#consultation";
             });
         }
+
+        const navPharmacie = document.querySelectorAll(".mamy")[2];
+        if(navPharmacie){
+            navPharmacie.addEventListener("click", () => {
+                location.hash = "#pharmacie";
+            });
+        }
     }, 0);
 
 

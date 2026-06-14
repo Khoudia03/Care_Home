@@ -47,6 +47,22 @@
       "email": "cissemamy21@gmail.com",
       "motDePasse": "Cisse0312",
       "id": 1781307515004
+    },
+    {
+      "nom": "Nafissatou",
+      "telephone": "777247388",
+      "adresse": "dakar",
+      "email": "nafy12@gmail.com",
+      "motDePasse": "Nafy123",
+      "id": 1781460106435
+    },
+    {
+      "nom": "papa",
+      "telephone": "77045677",
+      "adresse": "dakar",
+      "email": "papa12@gmail.com",
+      "motDePasse": "Papa123",
+      "id": 1781467849924
     }
   ],
   "produits": []

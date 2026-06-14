@@ -3,7 +3,7 @@ import { connexion } from "./pages/connexion.js";
 import { inscription } from "./pages/inscription.js";
 import { accueil } from "./pages/accueil.js";
 import { consultation } from "./pages/consultation.js";
-// import { pharmacie } from "./pages/pharmacie.js";
+import { pharmacie } from "./pages/pharmacie.js";
 
 const routes = {
     "#bienvenue": bienvenue,
@@ -11,7 +11,7 @@ const routes = {
     "#inscription": inscription,
     "#accueil": accueil,
     "#consultation": consultation,
-    // "#pharmacie": pharmacie
+    "#pharmacie": pharmacie
 };
 
 
