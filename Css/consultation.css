@@ -1,0 +1,157 @@
+#consultation{
+    height: 100vh;
+}
+
+.fondconsultation{
+    overflow-y: scroll;
+    background-image: url("../Images/consultation.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.cons{
+    text-align: center;
+    color: #035049;
+    margin-top: 20px;
+}
+
+.pc{
+    text-align: center;
+    margin-top: 10px;
+    color: #3A979C;
+}
+
+.enligne{
+    display: flex;
+    margin-top: 30px;
+    margin-left: 500px;
+    width: 800px;
+    height: 200px;
+    background-color: #d1eff0;
+}
+.ligne1a{
+    background-image: url("../Images/online.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 300px;
+    height: 150px;
+    margin: 25px;
+}
+.video{
+    margin-top: 20px;
+    font-size: large;
+    margin-left: 100px;
+    color: rgb(69, 67, 67);
+}
+.cinq{
+    color: #035049;
+    margin-top: 60px;
+    margin-left: 100px;
+}
+.ligne1aa{
+    margin-top: 20px;
+    margin-left: 100px;
+    color: #035049;
+}
+.ligne2a{
+    background-image: url("../Images/domicile.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 300px;
+    height: 150px;
+    margin: 25px;
+}
+.qualite{
+    margin-top: 30px;
+    margin-left: 500px;
+    width: 800px;
+    height: 300px;
+    background-color: #97f7fc;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.med{
+    margin-top: 30px;
+    margin-left: 500px;
+}
+.doctors{
+    display: flex;
+    margin-top: 30px;
+    margin-left: 500px;
+    width: 800px;
+    height: 200px;
+    background-color: #d1eff0;
+}
+.docndiaye{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-image: url("../Images/dr_ndiaye.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 25px;
+}
+.prix{
+    color: #035049;
+    margin-top: 30px;
+    margin-left: 100px;
+}
+.docfall{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-image: url("../Images/dr-fall.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 25px;
+}
+.docdiop{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-image: url("../Images/dr-diop.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 25px;
+}
+.docsarr{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-image: url("../Images/dr-sarr.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 25px;
+}
+.doccisse{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-image: url("../Images/dr-cisse.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 25px;
+}
+.docfaye{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-image: url("../Images/dr-faye.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 25px;
+}

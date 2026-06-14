@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lora:ital,wght@0,400..700;1,400..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+#accueil{
+    height: 100vh;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    height: 50px;
+}
+.mamy{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    cursor: pointer;
+}
+i{
+    margin-left: 10px;
+}
+main{
+    background-image: url("../Images/accueil.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    background-position: center;
+    overflow-y: scroll;
+}
+footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+}
+.foot1{
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+.foot1a, .foot1b{
+    font-family: "Lora", serif;
+    font-size: 20px;
+    font-weight: bolder;
+}
+.h{
+
+    color: white;
+    margin-left: -1500px;
+    margin-top: 50px;
+}
+.b{
+    font-size: xx-large;
+    margin-top: 150px;
+    margin-left: 200px;
+    color: white;
+     font-family: "Lora", serif;
+}
+.propo{
+    text-align: center;
+    margin-top: 350px;
+    margin-right: 500px;
+    font-size: 50px;
+    color: white;
+}
+.pp{
+    font-family: "Lora", serif;
+    font-size: xx-large;
+    color: white;
+    text-align: center;
+    margin-right: 600px;
+    margin-top: 100px;
+}

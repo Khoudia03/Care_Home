@@ -1,0 +1,84 @@
+#connexion{
+    height: 100vh;
+    background-image: url("../Images/ins-con.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.btn1{
+    width: 100px;
+    height: 50px;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.c-connex{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.connex{
+    width: 600px;
+    height: 700px;
+    text-align: center;
+}
+.connection{
+    margin-top: 10px;
+}
+.b-r{
+    margin-top: 10px;
+}
+.input1{
+    width: 500px;
+    height: 45px;
+    border: 1px solid #3A979C;
+    background-color: #BBDDE7;
+    border-radius: 15px;
+    text-align: center;
+    margin-top: 5px;
+}
+.mail{
+    margin-left: -450px;
+    margin-top: 100px;
+     font-size: large;
+    font-weight: bolder;
+}
+
+.input2{
+    width: 500px;
+    height: 45px;
+    border: 1px solid #3A979C;
+    background-color: #BBDDE7;
+    border-radius: 15px;
+    margin-top: 5px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bolder;
+}
+.passwd{
+    margin-left: -400px;
+    margin-top: 20px;
+    font-size: large;
+    font-weight: bolder;
+}
+.mp{
+    margin-top: 10px;
+    margin-left: 400px;
+    color: #035049;
+    font-size: small;
+}
+.btnC1{
+    margin-top: 50px;
+    width: 500px;
+    height: 45px;
+    border-radius: 15px;
+}
+.p-c{
+    margin-top: 30px;
+}
+.compte{
+    font-size: 15px;
+    width: 135px;
+    margin-top: 10px;
+    color: #035049;
+    border-radius: 20px;
+}

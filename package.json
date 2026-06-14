@@ -1,0 +1,12 @@
+{
+  "name": "carehome",
+  "version": "1.0.0",
+  "description": "CareHome SPA avec json-server comme base de données",
+  "scripts": {
+    "server": "json-server --watch db.json --port 3000",
+    "dev": "json-server --watch db.json --port 3000 --static ."
+  },
+  "devDependencies": {
+    "json-server": "^0.17.4"
+  }
+}

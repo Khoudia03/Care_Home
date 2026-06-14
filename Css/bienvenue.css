@@ -1,0 +1,122 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+}
+#bienvenue{
+    height: 100vh;
+    background-image: url("../Images/bienvenue.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.con-logo{
+    display: flex;
+    justify-content: center;
+}
+.logo{
+    height: 100px;
+    width: 100px;
+    background-image: url("../Images/logo.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: 10px;
+}
+h1{
+    display: flex;
+    justify-content: center;
+}
+.care{
+    color: #035049;
+}
+h4{
+    display: flex;
+    justify-content: center;
+    font-size:large;
+    margin-top: 20px;
+}
+.p1{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    line-height: 20px;
+}
+.g-div{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.div1{
+    width: 200px;
+    height: 100px;
+    border-radius: 5px;
+    background-color: #F5F5F5;
+    margin-left: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.div11{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: #CCF7EB;
+}
+.div2{
+    width: 200px;
+    height: 100px;
+    border-radius: 5px;
+    background-color: #F5F5F5;
+    margin-left: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.div22{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: #CCF7EB;
+}
+.div3{
+    width: 200px;
+    height: 100px;
+    border-radius: 5px;
+    background-color: #F5F5F5;
+    margin-left: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.div33{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: #CCF7EB;
+}
+.but{
+    display: flex;
+    justify-content: center;
+}
+button{
+    width: 300px;
+    height: 50px;
+    border-radius: 30px;
+    border: none;
+    background-color: #3A979C;
+    color: #F5F5F5;
+    font-weight: bolder;
+    font-size: large;
+
+}

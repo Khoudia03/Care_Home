@@ -1,0 +1,53 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "nomComplet": "Mami Cisse",
+      "telephone": "+221777059828",
+      "adresse": "dakar",
+      "email": "exemple1@gmail.com",
+      "motDePasse": "Mami123"
+    },
+    {
+      "id": 2,
+      "nomComplet": "Bakary Diassy",
+      "telephone": "+221777129988",
+      "adresse": "dakar",
+      "email": "exemple2@gmail.com",
+      "motDePasse": "Bakary123"
+    },
+    {
+      "id": 3,
+      "nomComplet": "Marc Faye",
+      "telephone": "+2217777888888",
+      "adresse": "dakar",
+      "email": "exemple3@gmail.com",
+      "motDePasse": "Marc123"
+    },
+    {
+      "id": 4,
+      "nomComplet": "Saly Faye",
+      "telephone": "+221777123456",
+      "adresse": "dakar",
+      "email": "exemple4@gmail.com",
+      "motDePasse": "Saly123"
+    },
+    {
+      "id": 5,
+      "nomComplet": "Aissatou Barry",
+      "telephone": "+221777991122",
+      "adresse": "rufisque",
+      "email": "exemple5@gmail.com",
+      "motDePasse": "Aissatou123"
+    },
+    {
+      "nom": "mami",
+      "telephone": "776541233",
+      "adresse": "dakar",
+      "email": "cissemamy21@gmail.com",
+      "motDePasse": "Cisse0312",
+      "id": 1781307515004
+    }
+  ],
+  "produits": []
+}
